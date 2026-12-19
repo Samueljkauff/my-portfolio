@@ -33,6 +33,7 @@ import jwtFlowImg from '@/images/JwtFlow.png';
 import impsPizzaImg from '@/images/Imps.png';
 import TrackUImg from '@/images/TrackU.png';
 import type { Projects } from '@/interfaces/projects';
+import LMSImage from '@/images/Learning Management System.png'
 
 
 export default {
@@ -65,6 +66,13 @@ export default {
         description: 'A dashboard to display your raw data from Spotify.',
         link: 'https://github.com/Samueljkauff/Track-U',
         type: 'code'
+      },
+      {
+        title: 'Learning Management System',
+        image: LMSImage,
+        description: 'A web application that allows users to learn subjects. Register as a student or teacher and start learning now! Teachers are able to create courses and assess students while students can enroll in courses and learn material. DISCLAIMER: This was a collaborative web app project done in a team of six for a Revature training course. MY RESPONSIBLITIES: Login and register flow and frontend forms. full JWT flow and lifecycle. This app was created initially in a monolithic architecture and later was converted to a micro service architecture',
+        link: 'https://github.com/Samueljkauff/Learning-Management-System',
+        type: 'code',
       },
       {
         title: 'JWT Auth Flow',
